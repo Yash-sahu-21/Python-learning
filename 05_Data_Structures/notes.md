@@ -38,3 +38,4 @@ Data structures are used to store and organize data efficiently.
 | Dictionary | Yes* | Yes | Keys: No |
 
 *Dictionaries maintain insertion order in Python 3.7+.
+

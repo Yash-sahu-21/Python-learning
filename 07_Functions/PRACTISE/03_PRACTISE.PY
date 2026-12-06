@@ -1,0 +1,10 @@
+# WRITE A PROGRAM TO FIND THE FACTORIAL 
+
+def fact(n):
+    if n == 0:
+        return 1
+    else:
+        return n * fact(n - 1)
+
+n = int(input("Enter a number to find its factorial: "))    
+print(f"The factorial of {n} is {fact(n)}")
